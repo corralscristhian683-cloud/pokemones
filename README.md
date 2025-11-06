@@ -1,8 +1,15 @@
-# Pokemon Search Selector
+# 🔍 Pokemon Search Selector
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Angular](https://img.shields.io/badge/Angular-17+-red.svg)](https://angular.io/)
+[![Ionic](https://img.shields.io/badge/Ionic-7+-blue.svg)](https://ionicframework.com/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5+-blue.svg)](https://www.typescriptlang.org/)
 
 Un componente Angular standalone completo para buscar y seleccionar Pokémon utilizando la PokéAPI. Desarrollado con Ionic Angular y TypeScript.
 
-## 🚀 Características
+![Pokemon Search Demo](https://via.placeholder.com/800x400/667eea/ffffff?text=Pokemon+Search+Selector+Demo)
+
+## ✨ Características
 
 - 🔍 **Búsqueda en tiempo real** con debouncing
 - 📱 **Diseño responsivo** para móvil y desktop  
@@ -13,6 +20,10 @@ Un componente Angular standalone completo para buscar y seleccionar Pokémon uti
 - 🧪 **Completamente testeado** con unit tests
 - 🎯 **TypeScript** con tipado completo
 - 🔧 **Componente standalone** - fácil de integrar
+
+## 🎮 Demo en Vivo
+
+[Ver Demo](https://tu-usuario.github.io/pokemon-search-selector) | [Documentación](./src/app/components/pokemon-search-selector/README.md)
 
 ## 📦 Instalación
 
@@ -261,3 +272,34 @@ MIT License - ver archivo LICENSE para detalles.
 - **PokéAPI**: https://pokeapi.co/ - API gratuita de Pokémon
 - **Ionic Framework**: https://ionicframework.com/
 - **Angular**: https://angular.io/
+##
+ 🤝 Contribuir
+
+¡Las contribuciones son bienvenidas! Por favor lee [CONTRIBUTING.md](CONTRIBUTING.md) para más detalles.
+
+1. Fork el proyecto
+2. Crea tu rama de feature (`git checkout -b feature/AmazingFeature`)
+3. Commit tus cambios (`git commit -m 'Add some AmazingFeature'`)
+4. Push a la rama (`git push origin feature/AmazingFeature`)
+5. Abre un Pull Request
+
+## 📄 Licencia
+
+Este proyecto está bajo la Licencia MIT - ver el archivo [LICENSE](LICENSE) para más detalles.
+
+## 🌟 Agradecimientos
+
+- [PokéAPI](https://pokeapi.co/) - API gratuita de Pokémon
+- [Ionic Framework](https://ionicframework.com/) - UI Components
+- [Angular](https://angular.io/) - Framework base
+
+## 📊 Estadísticas del Proyecto
+
+![GitHub stars](https://img.shields.io/github/stars/tu-usuario/pokemon-search-selector?style=social)
+![GitHub forks](https://img.shields.io/github/forks/tu-usuario/pokemon-search-selector?style=social)
+![GitHub issues](https://img.shields.io/github/issues/tu-usuario/pokemon-search-selector)
+![GitHub pull requests](https://img.shields.io/github/issues-pr/tu-usuario/pokemon-search-selector)
+
+---
+
+⭐ ¡Dale una estrella si te gustó el proyecto! ⭐
