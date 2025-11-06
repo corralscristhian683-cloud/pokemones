@@ -1,0 +1,7 @@
+{
+  "name": "pokemon-search-selector",
+  "integrations": {
+    "angular": {}
+  },
+  "type": "angular"
+}

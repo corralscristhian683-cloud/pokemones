@@ -1,0 +1,85 @@
+/*
+ * App Global CSS
+ * ----------------------------------------------------------------------------
+ * Put style rules here that you want to apply globally. These styles are for
+ * the entire app and not just one component. Additionally, this file can be
+ * used as an entry point to import other CSS/Sass files to be included in the
+ * output CSS.
+ * For more information on global stylesheets, visit the documentation:
+ * https://ionicframework.com/docs/layout/global-stylesheets
+ */
+
+/* Core CSS required for Ionic components to work properly */
+@import "@ionic/angular/css/core.css";
+
+/* Basic CSS for apps built with Ionic */
+@import "@ionic/angular/css/normalize.css";
+@import "@ionic/angular/css/structure.css";
+@import "@ionic/angular/css/typography.css";
+@import '@ionic/angular/css/display.css';
+
+/* Optional CSS utils that can be commented out */
+@import "@ionic/angular/css/padding.css";
+@import "@ionic/angular/css/float-elements.css";
+@import "@ionic/angular/css/text-alignment.css";
+@import "@ionic/angular/css/text-transformation.css";
+@import "@ionic/angular/css/flex-utils.css";
+
+/**
+ * Ionic Dark Mode
+ * -----------------------------------------------------
+ * For more info, please see:
+ * https://ionicframework.com/docs/theming/dark-mode
+ */
+
+/* @import "@ionic/angular/css/palettes/dark.always.css"; */
+/* @import "@ionic/angular/css/palettes/dark.class.css"; */
+@import '@ionic/angular/css/palettes/dark.system.css';
+
+/* Custom Global Styles */
+:root {
+  --ion-font-family: 'Roboto', sans-serif;
+}
+
+/* Pokemon Type Colors - Global */
+.type-normal { --background: #A8A878; --color: white; }
+.type-fire { --background: #F08030; --color: white; }
+.type-water { --background: #6890F0; --color: white; }
+.type-electric { --background: #F8D030; --color: #333; }
+.type-grass { --background: #78C850; --color: white; }
+.type-ice { --background: #98D8D8; --color: #333; }
+.type-fighting { --background: #C03028; --color: white; }
+.type-poison { --background: #A040A0; --color: white; }
+.type-ground { --background: #E0C068; --color: #333; }
+.type-flying { --background: #A890F0; --color: white; }
+.type-psychic { --background: #F85888; --color: white; }
+.type-bug { --background: #A8B820; --color: white; }
+.type-rock { --background: #B8A038; --color: white; }
+.type-ghost { --background: #705898; --color: white; }
+.type-dragon { --background: #7038F8; --color: white; }
+.type-dark { --background: #705848; --color: white; }
+.type-steel { --background: #B8B8D0; --color: #333; }
+.type-fairy { --background: #EE99AC; --color: white; }
+
+/* Smooth animations */
+* {
+  transition: all 0.2s ease;
+}
+
+/* Custom scrollbar for webkit browsers */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--ion-color-light);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--ion-color-medium);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--ion-color-primary);
+}
